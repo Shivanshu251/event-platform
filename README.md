@@ -27,8 +27,15 @@ shareable event URL, and manage attendees from a dashboard.
 
 ### Requirements
 
-- [Bun](https://bun.sh/)
-- A connected Supabase project with the app's schema and storage configuration
+- [Node.js and npm](https://nodejs.org/) to install Bun, and a connected
+  Supabase project with the app's schema and storage configuration
+
+Install Bun globally with npm, then verify the installation:
+
+```sh
+npm install -g bun
+bun --version
+```
 
 Install dependencies and start the development server:
 
